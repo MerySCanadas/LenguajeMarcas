@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+div {
+    font-style: italic;
+}
+
+.negrita {
+    font-weight: bold;
+}
+
+div div {
+    text-decoration: underline;
+}
+
+div div div {
+    color: red;
+}
+
+#contenedor1 > div > p {
+    color: green;
+}
+
+.tam20 {
+    font-size: 20px;
+}
+
+body > div:hover {
+    background-color: lightcyan;
+}
+
+p:hover {
+    background-color: lightgoldenrodyellow;
+}
+
+p:active {
+    color: purple;
+    outline: solid purple 2px;
+}
+
+input[type="text"] {
+    background-color: aquamarine;
+}
+
+input[type="button"] {
+    color: orange;
+}
+
+input:focus {
+    outline: solid greenyellow 2px;
+}

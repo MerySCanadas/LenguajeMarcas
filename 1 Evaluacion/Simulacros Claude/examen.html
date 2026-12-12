@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang='es'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Mi libreria</title>
+    <link rel='stylesheet' href='examen.css'>
+</head>
+
+<body>
+    <header>
+        <h1>Mi librería</h1>
+        <nav>
+            <a href="inicio.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Nuestros libros</h2>
+            <table>
+                <tr>
+                    <th>Título</th>
+                    <th>Autora</th>
+                    <th>Precio</th>
+                </tr>
+                <tr>
+                    <td>Libro 1</td>
+                    <td>Autora 1</td>
+                    <td>19,95€</td>
+                </tr>
+                <tr>
+                    <td>Libro 2</td>
+                    <td>Autora 2</td>
+                    <td>24,95€</td>
+                </tr>
+                <tr>
+                    <td>Libro 3</td>
+                    <td>Autora 3</td>
+                    <td>21,50€</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Reserva tu Libro</h2>
+            <form method="get">
+                <div>
+                    <label for="input_nombre">Nombre</label>
+                    <input type="text" name="nombre" id="input_nombre">
+                </div>
+                <div>
+                    <label for="input_fecha">Fecha de recogida</label>
+                    <input type="date" name="fecha" id="input_fecha">
+                </div>
+                <div>
+                    <label for="opciones">Elige tu libro</label>
+                    <select name="opciones" id="opciones">
+                        <option value="libro1">Libro 1</option>
+                        <option value="libro2">Libro 2</option>
+                        <option value="libro3">Libro 3</option>
+                    </select>
+                </div>
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Librería · 2026</p>
+    </footer>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang='es'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Refugio Patitas</title>
+    <link rel='stylesheet' href='refugio.css'>
+</head>
+
+<body>
+    <header>
+        <h1>Refugio Patitas</h1>
+        <p class="lema">Adopta, no compres</p>
+        <nav>
+            <a href="#adopta">Adopta</a>
+            <a href="#comoayudar">Cómo ayudar</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2 id="adopta">Adopta</h2>
+            <table>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Especie</th>
+                    <th>Edad</th>
+                    <th>Foto</th>
+                </tr>
+                <tr>
+                    <td class="nombre">Bichi</td>
+                    <td>Podenco</td>
+                    <td>3 años</td>
+                    <td><img src="imagenes/podenco.jpg" alt="Bichi" height="80"></td>
+                </tr>
+                <tr>
+                    <td class="nombre">Chuli</td>
+                    <td>Mestizo</td>
+                    <td>2 años</td>
+                    <td><img src="imagenes/perrito.jpg" alt="Chuli" height="80"></td>
+                </tr>
+                <tr>
+                    <td class="nombre">Michi</td>
+                    <td>Gato mestizo</td>
+                    <td>1 año</td>
+                    <td><img src="imagenes/michi.jpg" alt="Michi" height="80"></td>
+                </tr>
+            </table>
+        </section>
+        <section>
+            <h2 id="comoayudar">Cómo ayudar</h2>
+            <ul>
+                <li>Adoptar</li>
+                <li>Acoger</li>
+                <li>Hacerse socia:
+                    <ol type="i">
+                        <li>Teaming: 1 € al mes</li>
+                        <li>Cuota petite: 5€ al mes</li>
+                        <li>Cuota socia: 10€ al mes</li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2 id="contacto">Contacto</h2>
+            <form method="get">
+                <div>
+                    <label for="input_nombre">Nombre</label>
+                    <input type="text" id="input_nombre" name="nombre">
+                </div>
+                <div>
+                    <label for="input_fecha">Fecha de la visita</label>
+                    <input type="date" name="fecha" id="input_fecha">
+                </div>
+                <div>
+                    <label for="opciones">¿A quién quieres adoptar?</label>
+                    <select name="opciones" id="opciones">
+                        <option value="bichi">Bichi</option>
+                        <option value="chuli" selected>Chuli</option>
+                        <option value="michi">Michi</option>
+                    </select>
+                </div>
+                <div>
+                    <input type="checkbox" id="adoptar" name="interes" value="adoptar">
+                    <label for="adoptar">Adoptar</label>
+                    <input type="checkbox" id="acoger" name="interes" value="acoger">
+                    <label for="acoger">Acoger</label>
+                    <input type="checkbox" id="voluntariado" name="interes" value="voluntariado" checked>
+                    <label for="voluntariado">Voluntariado</label>
+                </div>
+                <label for="textarea">Comentarios</label>
+                <div>
+                    <textarea name="texto" id="textarea" cols="40" rows="4"></textarea>
+                </div>
+                <input type="submit" value="Enviar">
+            </form>
+
+            <p><a href="https://www.google.es" target="_blank">Google</a></p>
+        </section>
+
+    </main>
+    <footer>
+        <span class="nombre-refugio">Refugio Patitas</span>
+        <span class="telefono">666 11 22 33</span>
+    </footer>
+</body>
+
+</html>

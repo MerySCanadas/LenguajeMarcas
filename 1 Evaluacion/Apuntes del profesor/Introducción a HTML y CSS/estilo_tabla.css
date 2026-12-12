@@ -1,0 +1,12 @@
+
+th {
+    color: red;
+    font-size: 24px;
+    background-color: lightblue;
+}
+
+/* "nombre" es la clase de los <td> con el nombre de la mascota. */
+.nombre {
+    font-weight: bold;
+    color: blue;
+}

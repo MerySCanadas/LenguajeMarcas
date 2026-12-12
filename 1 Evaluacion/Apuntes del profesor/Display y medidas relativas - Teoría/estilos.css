@@ -1,0 +1,174 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f4f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CABECERA */
+
+header {
+    background-color: #263b59;
+    color: white;
+    text-align: center;
+    padding: 30px 5%;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #263b59;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+/* 1. DISPLAY BLOCK */
+
+.caja-block {
+    display: block;
+
+    /* Cada caja ocupa una línea */
+    width: 100%;
+
+    background-color: #b8d8f0;
+    border: 2px solid #3985bd;
+
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* 2. DISPLAY INLINE */
+
+.caja-inline {
+    display: inline;
+
+    /* En inline, width y height no controlan
+       las dimensiones de la caja como en block */
+    background-color: #f8d69a;
+    border: 2px solid #d99a25;
+
+    padding: 10px;
+    margin: 5px;
+
+}
+
+/* 3. DISPLAY INLINE-BLOCK */
+
+.caja-inline-block {
+    display: inline-block;
+
+    /* Podemos establecer dimensiones */
+    width: 28%;
+    height: 80px;
+
+    background-color: #b9e5c5;
+    border: 2px solid #36985a;
+
+    padding: 15px;
+    margin: 5px;
+
+    text-align: center;
+}
+
+/* 4. CAMBIAR EL DISPLAY NATURAL DE LOS ENLACES */
+
+.ejemplo-enlaces a {
+    display: block;
+
+    /* Los enlaces son inline de forma natural,
+       pero los convertimos en block */
+    background-color: #dce8f7;
+    color: #263b59;
+
+    padding: 10px;
+    margin-bottom: 5px;
+
+    text-decoration: none;
+}
+
+.ejemplo-enlaces a:hover {
+    background-color: #b8d0ed;
+}
+
+/* 5. MEDIDAS RELATIVAS CON PORCENTAJES */
+
+.contenedor-porcentajes {
+    width: 100%;
+    background-color: #eee;
+    padding: 10px;
+}
+
+.ancho-50 {
+    width: 50%;
+    background-color: #8fc5e8;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.ancho-75 {
+    width: 75%;
+    background-color: #80c9b0;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.ancho-100 {
+    width: 100%;
+    background-color: #f2c879;
+    padding: 10px;
+}
+
+/* 6. UTILIZAR CALC() */
+
+.contenedor-calc {
+    width: 100%;
+    background-color: #eee;
+    padding: 10px;
+}
+
+.caja-calc {
+    width: calc(100% - 40px);
+
+    /* Se resta 40px al ancho disponible */
+    background-color: #d8b9e8;
+    border: 2px solid #945bb5;
+
+    padding: 15px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #263b59;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

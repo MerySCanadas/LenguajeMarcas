@@ -1,0 +1,15 @@
+#div-ej1 {
+    width: 700px;
+    height: 500px;
+    background-color: lightskyblue;
+}
+
+#bloque {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background-color: red;
+}
+
+/* left (espacio desde la izquierda) */
+/* top (epacio desde arriba) */

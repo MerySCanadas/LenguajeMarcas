@@ -1,0 +1,38 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+p, a {
+    border: 2px solid black;
+}
+
+html {
+    background-color: azure;
+}
+
+body {
+    padding: 10px;
+    background-color: lightgoldenrodyellow;
+}
+
+p {
+    background-color: lightgreen;
+}
+
+/* Párrafos con clase "margin-down" aplican el margen inferior. */
+p.margin-down {
+    /* arriba dcha abajo izq */
+    margin: 0 0 10px 0;
+    /*
+        También se pueden poner por separado, quedando:
+        margin-top: 0;
+        margin-right: 0;
+        margin-bottom: 0;
+        margin-left: 0;
+    */
+}
+
+a {
+    background-color: lightpink;
+}

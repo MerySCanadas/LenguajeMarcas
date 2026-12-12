@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang='es'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Jornadas Mujeres en la Tecnología</title>
+    <link rel='stylesheet' href='jornadas.css'>
+</head>
+
+<body>
+    <header>
+        <h1>Jornadas Mujeres en la Tecnología</h1>
+        <p class="subtitulo">Charlas, talleres y networking para mujeres en el sector tech</p>
+
+        <nav>
+            <a href="#programa">Programa</a>
+            <a href="#ponentes">Ponentes</a>
+            <a href="#inscripcion">Inscripción</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="programa">
+            <h2>Programa</h2>
+            <ol>
+                <li>Día 1
+                    <ol type="a">
+                        <li>Charla 1</li>
+                        <li>Charla 2 </li>
+                        <li>Charla 3</li>
+                    </ol>
+                </li>
+
+                <li>Día 2
+                    <ol type="a">
+                        <li>Charla 1</li>
+                        <li>Charla 2 </li>
+                        <li>Charla 3</li>
+                    </ol>
+                </li>
+            </ol>
+        </section>
+
+        <section id="ponentes">
+            <h2>Ponentes</h2>
+            <div class="tarjeta">
+                <img src="imagenes/hedy_lamarr.jpg" alt="HedyLamarr">
+                <p>Hedy Lamarr</p>
+                <a href="https://es.wikipedia.org/wiki/Hedy_Lamarr" target="_blank">Ver perfil</a>
+            </div>
+
+            <div class="tarjeta">
+                <img src="imagenes/margaret.jpg" alt="Margaret">
+                <p>Margaret Hamilton</p>
+                <a href="https://es.wikipedia.org/wiki/Margaret_Hamilton_(cient%C3%ADfica)" target="_blank">Ver
+                    perfil</a>
+            </div>
+
+            <div class="tarjeta">
+                <img src="imagenes/radia.jpg" alt="Radia">
+                <p>Radia Perlman</p>
+                <a href="https://es.wikipedia.org/wiki/Radia_Perlman" target="_blank">Ver perfil</a>
+            </div>
+        </section>
+
+        <section id="inscripcion">
+            <h2>Inscripción</h2>
+            <form method="get">
+                <div>
+                    <label for="input_nombre">Nombre</label>
+                    <input type="text" id="input_nombre" name="nombre">
+                </div>
+                <div>
+                    <label for="input_correo">Correo electrónico</label>
+                    <input type="text" id="input_correo" name="email">
+                </div>
+                <div>
+                    <label for="input_fecha">Fecha asistencia</label>
+                    <select name="fecha" id="input_fecha">
+                        <option value="dia1">Día 1</option>
+                        <option value="dia2">Día 2</option>
+                    </select>
+                </div>
+               
+                <div>
+                    <input type="checkbox" id="opcion1" name="op1">
+                    <label for="opcion1" class="checkbox-label">Tema 1</label>
+                    <input type="checkbox" id="opcion2" name="op2">
+                    <label for="opcion2" class="checkbox-label">Tema 2</label>
+                    <input type="checkbox" id="opcion3" name="op3">
+                    <label for="opcion3" class="checkbox-label">Tema 3</label>
+                </div>
+
+                <label for="textarea">Comentarios</label>
+                <div>
+                    <textarea name="texto" id="textarea" rows="5"></textarea>
+                </div>
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <span class="evento">Jornadas 2026</span>
+        <span class="fecha"> 15-16 Marzo</span>
+    </footer>
+
+</body>
+
+</html>

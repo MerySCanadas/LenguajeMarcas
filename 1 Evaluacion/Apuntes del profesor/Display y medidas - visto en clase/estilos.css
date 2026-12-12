@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+div {
+    height: 200px;
+    width: 100px;
+    background-color: lightcyan;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    height: 700px;
+    width: 700px;
+    background-image: url("león.jpg");
+    background-size: cover;
+}
+
+a {
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    background-color: lightgoldenrodyellow;
+    border-left: solid 2px green;
+    border-right: solid 2px red;
+}
+
+#enlaces {
+    width: 400px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+
+    a {
+        display: block;
+        /* El 100% del ancho de dónde está contenido */
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,22 @@
+p {
+    font-family: "Times New Roman", "Arial", "Courier New", monospace;
+}
+
+#parrafo1 {
+    color: red;
+    font-style: italic;
+}
+
+#parrafo3 {
+    color: #9ba511;
+    text-decoration: underline;
+}
+
+.clase1 {
+    color: blueviolet;
+    font-weight: bold;
+}
+
+.clase2 {
+    font-size: 20px;
+}

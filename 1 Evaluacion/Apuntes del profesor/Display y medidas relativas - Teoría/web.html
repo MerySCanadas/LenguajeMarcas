@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendiendo CSS: display</title>
+
+    <!-- Enlazamos el documento CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Aprendiendo CSS: display</h1>
+        <p>Block, inline, inline-block y medidas relativas</p>
+    </header>
+
+    <main>
+
+        <!-- INTRODUCCIÓN -->
+        <section>
+            <h2>1. ¿Qué es la propiedad display?</h2>
+
+            <p>
+                La propiedad <strong>display</strong> de CSS determina
+                cómo se comporta visualmente un elemento en la página:
+                si ocupa toda una línea, si comparte espacio con otros
+                elementos o si permite establecer dimensiones.
+            </p>
+        </section>
+
+        <!-- BLOCK -->
+        <section>
+            <h2>2. Display: block</h2>
+
+            <p>
+                Los elementos de tipo block comienzan en una línea nueva
+                y ocupan todo el ancho disponible de su contenedor,
+                por defecto.
+            </p>
+
+            <p>Algunas etiquetas que son block de forma natural:</p>
+
+            <ul>
+                <li>div</li>
+                <li>p</li>
+                <li>h1, h2, h3...</li>
+                <li>header</li>
+                <li>section</li>
+                <li>article</li>
+                <li>footer</li>
+                <li>ul y li</li>
+            </ul>
+
+            <p>Ejemplo visual:</p>
+
+            <div class="caja-block">Caja 1: display block</div>
+            <div class="caja-block">Caja 2: display block</div>
+            <div class="caja-block">Caja 3: display block</div>
+
+            <p>
+                Observa cómo cada caja ocupa una línea independiente,
+                aunque su contenido sea pequeño.
+            </p>
+        </section>
+
+        <!-- INLINE -->
+        <section>
+            <h2>3. Display: inline</h2>
+
+            <p>
+                Los elementos inline no generan un salto de línea.
+                Se colocan uno a continuación de otro, ocupando
+                únicamente el espacio necesario para su contenido.
+            </p>
+
+            <p>Algunas etiquetas inline de forma natural:</p>
+
+            <ul>
+                <li>span</li>
+                <li>a</li>
+                <li>strong</li>
+                <li>em</li>
+                <li>label</li>
+            </ul>
+
+            <p>Ejemplo visual:</p>
+
+            <span class="caja-inline">Elemento 1</span>
+            <span class="caja-inline">Elemento 2</span>
+            <span class="caja-inline">Elemento 3</span>
+
+            <p>
+                Los tres elementos aparecen en la misma línea.
+                Su ancho depende del contenido.
+            </p>
+        </section>
+
+        <!-- INLINE-BLOCK -->
+        <section>
+            <h2>4. Display: inline-block</h2>
+
+            <p>
+                Combina características de block e inline:
+                los elementos se colocan uno junto a otro,
+                pero permiten establecer ancho, alto, padding y margin.
+            </p>
+
+            <p>
+                Por defecto, no es el display natural más habitual
+                de las etiquetas HTML. Podemos aplicarlo mediante CSS.
+            </p>
+
+            <p>Ejemplo visual:</p>
+
+            <div class="caja-inline-block">Caja 1</div>
+            <div class="caja-inline-block">Caja 2</div>
+            <div class="caja-inline-block">Caja 3</div>
+
+            <p>
+                Las cajas permanecen en la misma línea, pero podemos
+                controlar sus dimensiones.
+            </p>
+        </section>
+
+        <!-- CAMBIO DE DISPLAY -->
+        <section>
+            <h2>5. Cambiar el display de una etiqueta</h2>
+
+            <p>
+                Una de las ventajas de CSS es que podemos modificar
+                el comportamiento visual natural de una etiqueta.
+            </p>
+
+            <p>
+                Por ejemplo, la etiqueta a es inline de forma natural.
+                Sin embargo, podemos convertirla en block para que
+                cada enlace aparezca en una línea diferente.
+            </p>
+
+            <div class="ejemplo-enlaces">
+                <a href="#">Inicio</a>
+                <a href="#">Servicios</a>
+                <a href="#">Contacto</a>
+            </div>
+
+            <p>
+                También podemos convertir elementos block en inline-block
+                para crear menús horizontales, tarjetas o botones.
+            </p>
+        </section>
+
+        <!-- PORCENTAJES -->
+        <section>
+            <h2>6. Utilizar medidas relativas: %</h2>
+
+            <p>
+                Las medidas relativas permiten adaptar los elementos
+                al tamaño de su contenedor, en lugar de utilizar
+                siempre píxeles.
+            </p>
+
+            <p>
+                Por ejemplo, si una caja tiene un ancho del 50%,
+                ocupará la mitad del ancho disponible de su contenedor.
+            </p>
+
+            <div class="contenedor-porcentajes">
+                <div class="ancho-50">
+                    50% de ancho
+                </div>
+
+                <div class="ancho-75">
+                    75% de ancho
+                </div>
+
+                <div class="ancho-100">
+                    100% de ancho
+                </div>
+            </div>
+
+            <p>
+                También podemos utilizar porcentajes para posicionar
+                elementos, por ejemplo con margin-left o top.
+            </p>
+        </section>
+
+        <!-- CALC -->
+        <section>
+            <h2>7. Ajustar dimensiones con calc()</h2>
+
+            <p>
+                La función calc() permite realizar operaciones
+                matemáticas con medidas CSS.
+            </p>
+
+            <p>
+                Es especialmente útil cuando necesitamos combinar
+                porcentajes con píxeles.
+            </p>
+
+            <div class="contenedor-calc">
+                <div class="caja-calc">
+                    100% - 40px
+                </div>
+            </div>
+
+            <p>
+                En este ejemplo utilizamos:
+                <strong>width: calc(100% - 40px);</strong>
+            </p>
+
+            <p>
+                Esto significa que la caja ocupará todo el ancho
+                disponible menos 40 píxeles.
+            </p>
+        </section>
+
+        <!-- RESUMEN -->
+        <section>
+            <h2>8. Resumen</h2>
+
+            <ul>
+                <li><strong>block:</strong> ocupa una línea completa por defecto.</li>
+                <li><strong>inline:</strong> ocupa solamente el espacio necesario y fluye con el texto.</li>
+                <li><strong>inline-block:</strong> permite colocar elementos en línea y controlar sus dimensiones.</li>
+                <li><strong>%:</strong> permite establecer medidas relativas al contenedor.</li>
+                <li><strong>calc():</strong> permite combinar diferentes unidades y realizar cálculos.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Práctica de HTML y CSS - Propiedad display</p>
+    </footer>
+
+</body>
+</html>

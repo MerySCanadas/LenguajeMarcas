@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+  <title id="title">La Terraza — Restaurante</title>
+  <desc id="desc">Logotipo mediterráneo con plato, cubiertos y hojas en verde oscuro y terracota sobre fondo crema.</desc>
+  <rect width="1000" height="800" fill="#F7F0E3"/>
+  <g fill="none" stroke="#234532" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Fork -->
+    <path stroke-width="13" d="M315 100 V178 Q315 199 333 211 Q345 219 345 239 V330"/>
+    <path stroke-width="13" d="M290 100 V173 M307 100 V173 M324 100 V173 M341 100 V173"/>
+    <!-- Knife -->
+    <path stroke-width="13" d="M665 100 C646 125 640 160 640 197 Q640 214 655 227 Q665 236 665 250 V330"/>
+    <!-- Plate -->
+    <circle cx="500" cy="225" r="145" stroke-width="14"/>
+    <circle cx="500" cy="225" r="124" stroke-width="3" opacity=".65"/>
+    <!-- Leaf sprig -->
+    <path stroke-width="7" d="M500 300 Q500 253 500 199"/>
+    <path fill="#C85F35" stroke="none" d="M500 250 C455 212 462 165 500 135 C538 165 545 212 500 250Z"/>
+    <path fill="#C85F35" stroke="none" d="M492 285 C438 278 408 244 412 204 C459 210 489 238 492 285Z"/>
+    <path fill="#C85F35" stroke="none" d="M508 285 C562 278 592 244 588 204 C541 210 511 238 508 285Z"/>
+  </g>
+  <text x="500" y="535" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="bold" letter-spacing="-4" fill="#234532">La Terraza</text>
+  <g stroke="#C85F35" stroke-width="3">
+    <path d="M150 600 H290"/>
+    <path d="M710 600 H850"/>
+  </g>
+  <text x="500" y="612" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="11" fill="#C85F35">RESTAURANTE</text>
+  <path d="M390 655 H610" stroke="#234532" stroke-width="2" opacity=".55"/>
+</svg>

@@ -1,0 +1,53 @@
+/* Reseteo universal: todos los elementos se dejan con margen y relleno 0 */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Verdana; /* Tipografía de toda la web */
+    font-size: 16px; /* Tamaño de fuente general de la web */
+    background-color: #F8F7F4; /* Color de fondo general */
+    color: #272B35; /* Color de texto general */
+}
+
+.seccion, h1, h2, p {
+    margin: 10px;
+}
+
+h1 {
+    font-size: 30px; /* Tamaño de fuente del título de arriba */
+}
+
+h2 {
+    font-size: 26px;
+}
+
+li {
+    margin: 10px 10px 10px 50px; /* Separación de los items de lista por la izquierda */
+}
+
+#titulo {
+    padding: 50px 25px 50px 25px;
+    /* Se invierten los colores de fondo-fuente del cuerpo */
+    background-color: #272B35;
+    color: #F8F7F4;
+}
+
+.cursiva {
+    font-style: italic;
+}
+
+.seccion {
+    border: 2px solid #272B35;
+    padding: 25px;
+}
+
+.seccion, .navegacion {
+    margin: 25px;
+}
+
+.ubicacion {
+    color: coral;
+    font-weight: bold;
+}

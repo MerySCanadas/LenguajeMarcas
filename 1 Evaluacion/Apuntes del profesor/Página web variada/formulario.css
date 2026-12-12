@@ -1,0 +1,21 @@
+h1 {
+    color: cyan;
+    background-color: rgb(233, 212, 173);
+}
+
+label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+textarea {
+    font-family: 'Courier New', Courier, monospace;
+    color: palevioletred;
+    font-style: italic;
+}
+
+.checkbox-label {
+    background-color: crimson;
+    color: white;
+    font-size: 26px;
+}
