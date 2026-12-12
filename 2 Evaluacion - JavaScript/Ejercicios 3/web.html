@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Ejercicios 3</title>
+    <link rel='stylesheet' href='estilos.css'>
+</head>
+<body>
+    <div class="ejercicio">
+        <h1>Ejercicio 1</h1>
+        <p>El usuario introduce una cadena.</p>
+        <p>Cuando pulsa el botón "Trocear", en el &lt;ul&gt; aparecerá cada carácter como un &lt;li&gt; independiente.</p>
+
+        <label for="cadena">Cadena: </label>
+        <input type="text" id="cadena">
+        <button id="botonTrocear" onclick="trocear()">Trocear</button>
+
+        <h2>Lista:</h2>
+        <ul id="lista"></ul>
+    </div>
+
+    <div class="ejercicio">
+        <h1>Ejercicio 2</h1>
+        <p>Haz que el cuadrado vaya aumentando de tamaño con cada click.</p>
+        <p>La cantidad de píxeles a aumentar el ancho/alto la decide el usuario con el input.</p>
+        
+        <label for="pixeles">Píxeles</label>
+        <input type="number" id="pixeles">
+
+        <div id="cuadrado" onclick="cambiarTamanio()"></div>
+    </div>
+
+    <div id="contenedor" class="ejercicio">
+        <h1>Ejercicio 3</h1>
+        <p>Genera 25 botones con el texto "Púlsame" aquí debajo.</p>
+        <p>Genéralos en 5 filas de 5 botones cada una.</p>
+        <p>Cuando se pulsa un botón, salta una alerta que dice "Botón pulsado!".</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
