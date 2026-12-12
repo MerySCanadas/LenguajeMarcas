@@ -1,0 +1,14 @@
+#cuadrados {
+    border: solid blue 2px;
+    padding: 20px;
+}
+
+.cuadrado {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+}
+
+img {
+    width: 200px;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Ejercicios 4</title>
+    <link rel='stylesheet' href='web.css'>
+</head>
+<body>
+    <p>En este div de debajo deben aparecer los números del 0 al 9 como botones.</p>
+
+    <div id="contenedorBotones"></div>
+
+    <p>Cuando se pulsa el botón, cambia su estado.</p>
+    <p>Los estados son "Sumar" y "Restar".</p>
+    <button id="botonEstado" onclick="cambiarEstado()">Sumar</button>
+
+    <p>Aquí se va acumulando la cantidad del botón que se pulse.</p>
+    <p>Si el botón de antes dice "Sumar", se suma la cantidad correspondiente.</p>
+    <p>Si el botón de antes dice "Restar", se resta la cantidad correspondiente.</p>
+    <p id="acumulado">Acumulado: 0</p>
+
+    <hr>
+
+    <p>Estos dos inputs recibirán dos cadenas del usuario.</p>
+
+    <input type="text" id="cadena1" oninput="comparar()">
+    <input type="text" id="cadena2" oninput="comparar()">
+
+    <p>CONFORME se introducen las cadenas, se muestra en la lista de debajo los caracteres en común.</p>
+    <p>Por ejemplo: si el usuario introduce "Monada" y "Hoja", en la lista se vería "o" y "a" (ojo que la "a" no aparezca duplicada).</p>
+
+    <h2>Lista:</h2>
+    <ul id="lista"></ul>
+
+    <hr>
+
+    <p>Cada botón tiene un número, que puede ser: 1 o 0.</p>
+    <p>Estos botones siempre se llevan la contraria...</p>
+    <p>Cada vez que pulsamos uno de ellos, se intercambiarán sus números.</p>
+
+    <button id="boton1" onclick="cambioNumero()">1</button>
+    <button id="boton0" onclick="cambioNumero()">0</button>
+
+    <hr>
+
+    <p>Genera cinco cuadrados iguales en el div de borde azul.</p>
+    <p>Usa la clase "cuadrado", que ya está en el CSS, sobre un "div".</p>
+    <p>Cada uno tiene que ser de un color distinto, empezando en este orden: yellow, red, violet, orange y pink.</p>
+    <p>Para ello, un array se encargará de guardar los colores, de nuevo, en ese orden concreto.</p>
+    
+    <div id="cuadrados"></div>
+
+    <hr>
+
+    <p>Genera un tablero de ajedrez similar al de esta imagen usando divs cuadrados.</p>
+    <img src="tablero_ajedrez.png" alt="No se pudo cargar la imagen">
+
+    <div id="tablero"></div>
+
+    <script src="web.js"></script>
+</body>
+</html>
