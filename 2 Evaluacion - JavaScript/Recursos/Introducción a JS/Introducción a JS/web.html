@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Introducción a JS</title>
+    <link rel='stylesheet' href='web.css'>
+</head>
+<body>
+    <p>Esta es la introducción a JavaScript</p>
+
+    <p>Pulsa el botón:</p>
+    <button onclick="mostrar_mensaje()">Púlsame</button>
+
+    <p>Pulsa este botón para incrementar el contador:</p>
+    <button onclick="incrementar()">Incrementar</button>
+
+    <p>Pulsa este botón para ver el contador:</p>
+    <button onclick="ver_contador()">Ver contador</button>
+
+    <p>CUIDADO: no debes tocar estos recuadros:</p>
+    <div id="areas-prohibidas">
+        <div class="recuadro" onmouseenter="area_tocada()"></div>
+        <div class="recuadro" onmouseenter="area_tocada()"></div>
+        <div class="recuadro" onmouseenter="area_tocada()"></div>
+    </div>
+
+    <p>Este recuadro te avisa cuando el puntero sale de él:</p>
+    <div id="recuadro1" class="recuadro" onmouseleave="puntero_sale()"></div>
+
+    <p>Este recuadro te avisa cuando se deja de pulsar el ratón:</p>
+    <div id="recuadro2" class="recuadro" onmouseup="click_arriba()"></div>
+
+    <p>Este recuadro te avisa tanto al entrar como al salir de él:</p>
+    <div id="recuadro3" class="recuadro" onmouseenter="puntero_entra_consola()" onmouseleave="puntero_sale_consola()"></div>
+
+    <p id="p-semaforo">Pulsa el botón para cambiar a ROJO:</p>
+    <button onclick="cambiar_semaforo()">Cambiar</button>
+    <div id="semaforo" class="recuadro"></div>
+    <!-- Ponemos el "script" abajo del todo -->
+    <script src="web.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+#areas-prohibidas > div {
+    display: inline-block;
+    background-color: red;
+}
+
+.recuadro {
+    width: 100px;
+    height: 100px;
+    margin: 30px;
+}
+
+#recuadro1 {
+    background-color: pink;
+}
+
+#recuadro2 {
+    background-color: goldenrod;
+}
+
+#recuadro3 {
+    background-color: greenyellow;
+}
+
+#semaforo {
+    background-color: green;
+}

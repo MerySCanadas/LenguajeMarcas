@@ -1,0 +1,44 @@
+* {
+    padding: 5px;
+    margin: 5px;
+    font-family: Helvetica;
+}
+
+h1 {
+    color: lightseagreen;
+    border-bottom: solid lightseagreen 2px;
+}
+
+.perfil {
+    display: inline-block;
+    text-align: center;
+}
+
+img {
+    width: 150px;           /* Ancho fijo */
+    height: 150px;          /* Alto fijo (debe ser igual al ancho) */
+    border: solid lightseagreen 2px;
+    border-radius: 50%;     /* Hace que el contenedor sea un círculo perfecto */
+    object-fit: cover;      /* Equivalente a background-size: cover */
+    object-position: center;/* Centra la imagen dentro del círculo */
+}
+
+th {
+    text-align: right;
+    font-weight: bold;
+    background-color: lightseagreen;
+    color: white;
+}
+
+td {
+    width: 140px;
+    text-align: left;
+}
+
+th, td {
+    border: solid lightseagreen 2px;
+}
+
+table {
+    border-collapse: collapse;
+}
