@@ -1,3 +1,4 @@
+//EJERCICIO 1
 let contenedorBotones = document.getElementById("contenedorBotones");
 let botonEstado = document.getElementById("botonEstado");
 let acumulado = document.getElementById("acumulado");
@@ -5,7 +6,8 @@ let sumar = true;
 let totalAcumulado = 0;
 
 for (let i = 0; i <= 9; i++) {
-    contenedorBotones.innerHTML += '<button onclick="pulsarNumero(' + i + ')">' + i + '</button>';
+    //contenedorBotones.innerHTML += '<button onclick="pulsarNumero(' + i + ')">' + i + '</button>';
+    contenedorBotones.innerHTML += `<button onclick="pulsarNumero(${i})">${i} </button>`;
 }
 
 
@@ -19,6 +21,12 @@ function cambiarEstado() {
     }
 }
 
+    /*if(botonEstado.innerHTML == "Sumar"){
+        botonEstado.innerHTML = "Restar"
+    } else {
+        botonEstado.innerHTML = "Sumar"
+    }*/
+
 function pulsarNumero(numero) {
     if (sumar == true) {
         totalAcumulado += numero
@@ -30,9 +38,9 @@ function pulsarNumero(numero) {
 }
 
 
-//EJERCICIO 2
 
-// Obtengo los dos inputs y la lista del HTML
+
+//EJERCICIO 2
 let inputCadena1 = document.getElementById("cadena1");
 let inputCadena2 = document.getElementById("cadena2");
 let lista = document.getElementById("lista");
@@ -106,5 +114,5 @@ for (let fila = 0; fila < 8; fila++) {
         }
         tablero.innerHTML += '<div style="display: inline-block; vertical-align: top; width: 25px; height: 25px; background-color: ' + color + '"></div>';
     }
-        tablero.innerHTML += "<br>";
+    tablero.innerHTML += "<br>";
 }
